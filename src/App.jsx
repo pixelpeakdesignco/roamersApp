@@ -141,7 +141,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-neutral-950 flex items-center justify-center sm:p-6 font-sans select-none">
       {/* iOS Device Frame */}
-      <div className="relative w-full h-screen sm:w-[390px] sm:h-[780px] sm:rounded-[48px] sm:border-[10px] sm:border-neutral-800 bg-[#F4F1EA] overflow-hidden shadow-2xl flex flex-col">
+      <div className="relative w-full h-screen sm:w-97.5 sm:h-195 sm:rounded-[48px] sm:border-10 sm:border-neutral-800 bg-[#F4F1EA] overflow-hidden shadow-2xl flex flex-col">
         {/* Stylized Apple Maps Vector Background */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
           <svg
@@ -250,7 +250,7 @@ export default function App() {
                 style={getCardStyle(card.id, index)}
                 className={`absolute inset-x-4 rounded-2xl shadow-lg transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] overflow-hidden ${
                   card.bg
-                } ${card.text} ${isActive ? 'h-[455px] shadow-2xl' : 'h-[260px] cursor-pointer hover:brightness-105'}`}
+                } ${card.text} ${isActive ? 'h-113.75 shadow-2xl' : 'h-65 cursor-pointer hover:brightness-105'}`}
               >
                 {/* CARD 1: Pinned Trip (White Card) */}
                 {card.id === 'trip' && (
@@ -453,7 +453,7 @@ export default function App() {
                                 e.stopPropagation();
                                 setSelectedPhoto(photo);
                               }}
-                              className={`h-32 rounded-xl bg-gradient-to-br ${photo.gradient} p-3 flex flex-col justify-end text-left shadow-sm hover:scale-[1.02] transition-transform`}
+                              className={`h-32 rounded-xl bg-linear-to-br ${photo.gradient} p-3 flex flex-col justify-end text-left shadow-sm hover:scale-[1.02] transition-transform`}
                             >
                               <span className="text-xs font-semibold drop-shadow">{photo.title}</span>
                             </button>
